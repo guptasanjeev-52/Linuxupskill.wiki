@@ -3,3 +3,10 @@
 ```
 pwd
 ```
+## List all files and directories,incluing hidden ones,in your current directory in a detailed format.
+ ls command known as list/file and directory name.
+ -a command known as for to show all list/directories with HIDDEN files.
+ -l command known as or longlist format
+```
+ls -al
+```
