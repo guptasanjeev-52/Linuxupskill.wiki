@@ -14,7 +14,7 @@ ls -al
 
  mkdir command stands to create a New directiory.
 ```
-mkdir/home/sanjeev/project_files
+mkdir /home/sanjeev/project_files
 ```
 ## 4.) Create a directory named project files inside your home directory?
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         
