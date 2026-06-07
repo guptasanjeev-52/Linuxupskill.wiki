@@ -10,12 +10,38 @@ pwd
 ```
 ls -al
 ```
-## 3.) Create a directory named project files inside your home directory?
+## 3.) Create a directory named project_files inside your home directory?
 
  mkdir command stands to create a New directiory.
 ```
 mkdir /home/sanjeev/project_files
 ```
-## 4.) Create a directory named project files inside your home directory?
+## 4.) Change your current working directory to /etc and verify it?
+
+   CD stands for CHANGE DIRECTORY.
+```
+cd /etc
+pwd
+```
+## 5.) Create three empty files named report1.txt, report2.txt, and report3.txt in the project _files directory?
+```
+cd /home/sanjeev/project_files
+touch report1.txt report2.txt report3.txt
+```
+
+## 6.) Use the cat command to create a new file named notes.txt and add some text content to it?
+
+     cat command is used to quickly open a file in terminal itself either in read / write/ Add.
+```
+cat > notes.txt
+```
+NOTE::- ctrl+D to exit write mode.
+
+## 7.) Display the calendar for the year 2026 ?
+
+
+
+ 
+
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         
 
