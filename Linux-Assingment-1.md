@@ -30,7 +30,7 @@ touch report1.txt report2.txt report3.txt
 ```
 
 ## 6.) Use the cat command to create a new file named notes.txt and add some text content to it?
-     cat command is used to quickly open a file in terminal itself either in read / write/ Add.
+cat command is used to quickly open a file in terminal itself either in read / write/ Add.
 ```
 cat > notes.txt
 ```
