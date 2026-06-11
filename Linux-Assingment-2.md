@@ -53,6 +53,53 @@ touch log1.txt
 ```
 cat /etc/oratab
 ```
-## 14.) 
+## 14.) Combine the content of part1.txt and part2.txt into a new file named final.txt ?
+```
+cat part1.txt part2.txt > final.txt
+```
+## 15.) Count the number of lines, words, and characters in a file named /var/log ?
+```
+wc /var/log
+```
+## 16.) Display only the number of lines in /etc/services ?
+```
+wc -l /etc/services
+```
+## 17.) Find all lines containing the word “error” inside /var/log ?
+```
+grep error /var/log
+```
+## 18.) Search recursively for the keyword “error” inside /var/log ?
+```
+grep -R error /var/log
+```
+## 19.) Count how many times the word “failed” appears in auth.log ?
+```
+grep failed auth.log | wc -l
+```
+## 20.) Copy a file named part1.txt from home location to /backup / ?
+```
+cp /home/sanjeev/part1.txt  /backup/
+```
+## 21.) Copy an entire directory /scripts (including its contents) to /backup/scripts/ ?
+```
+cp -r /scripts /backup/scripts/
+```
+## 22.) Rename the file part1.txt to data_old.txt ?
+```
+mv part1.txt data_old.txt
+```
+## 23.) Move all .txt files from home directory to home directory/backup ?
+```
+mv /home/sanjeev/*.txt /home/sanjeev/backup/
+```
+## 24.) Display the full calendar for the year 2026 ?
+```
+cal 2026
+```
+## 25.) Show the calendar for the current month along with the previous and next month ?
+```
+cal -3
+```
 
-
+# THANKYOU!
